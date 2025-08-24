@@ -13,16 +13,17 @@
     <style>
         body {
             font-family: 'Inter', sans-serif;
-            background-color: #f7fafc;
+            background-color: #0c0a09; /* Koyu tema için ana arka plan */
+            color: #d4d4d4; /* Ana metin rengi */
         }
         .nav-link {
             transition: color 0.3s ease;
         }
         .nav-link:hover {
-            color: #4c51bf;
+            color: #6366f1; /* Açık renkli hover */
         }
         .nav-link.active {
-            color: #4c51bf;
+            color: #6366f1; /* Açık renkli aktif link */
             font-weight: 600;
         }
         /* Custom scrollbar styles */
@@ -30,14 +31,14 @@
             width: 8px;
         }
         ::-webkit-scrollbar-track {
-            background: #f1f5f9;
+            background: #1f2937;
         }
         ::-webkit-scrollbar-thumb {
-            background: #cbd5e1;
+            background: #4b5563;
             border-radius: 4px;
         }
         ::-webkit-scrollbar-thumb:hover {
-            background: #94a3b8;
+            background: #6b7280;
         }
         @keyframes fadeIn {
             from { opacity: 0; transform: translateY(20px); }
@@ -48,13 +49,13 @@
         }
     </style>
 </head>
-<body class="bg-gray-50 text-gray-800">
+<body class="bg-stone-950 text-neutral-200">
 
     <!-- Navigation Bar -->
-    <nav class="bg-white sticky top-0 z-50 shadow-md">
+    <nav class="bg-gray-900 sticky top-0 z-50 shadow-md">
         <div class="container mx-auto px-4 py-4 flex justify-between items-center">
             <!-- Logo -->
-            <a href="#home" class="text-2xl font-bold text-gray-900">WildHunt <span class="text-indigo-600">FRC</span></a>
+            <a href="#home" class="text-2xl font-bold text-white">WildHunt <span class="text-indigo-500">FRC</span></a>
 
             <!-- Desktop Menu -->
             <div class="hidden md:flex space-x-8 text-lg font-medium">
@@ -67,7 +68,7 @@
             </div>
 
             <!-- Mobile Menu Button -->
-            <button id="mobile-menu-button" class="md:hidden p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500 text-white">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
                 </svg>
@@ -75,22 +76,22 @@
         </div>
 
         <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg py-2">
-            <a href="#vision" class="block py-2 px-4 text-center nav-link border-b border-gray-100">Vizyon & Misyon</a>
-            <a href="#about" class="block py-2 px-4 text-center nav-link border-b border-gray-100">Hakkımızda</a>
-            <a href="#team" class="block py-2 px-4 text-center nav-link border-b border-gray-100">Takımımız</a>
-            <a href="#projects" class="block py-2 px-4 text-center nav-link border-b border-gray-100">Projeler</a>
-            <a href="#sponsors" class="block py-2 px-4 text-center nav-link border-b border-gray-100">Sponsorlar</a>
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-900 shadow-lg py-2">
+            <a href="#vision" class="block py-2 px-4 text-center nav-link border-b border-gray-700">Vizyon & Misyon</a>
+            <a href="#about" class="block py-2 px-4 text-center nav-link border-b border-gray-700">Hakkımızda</a>
+            <a href="#team" class="block py-2 px-4 text-center nav-link border-b border-gray-700">Takımımız</a>
+            <a href="#projects" class="block py-2 px-4 text-center nav-link border-b border-gray-700">Projeler</a>
+            <a href="#sponsors" class="block py-2 px-4 text-center nav-link border-b border-gray-700">Sponsorlar</a>
             <a href="#contact" class="block py-2 px-4 text-center nav-link">İletişim</a>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <header id="home" class="relative bg-gray-900 text-white min-h-[60vh] md:min-h-[75vh] flex items-center justify-center p-4 overflow-hidden">
-        <div class="absolute inset-0 bg-cover bg-center opacity-30" style="background-image: url('https://placehold.co/1920x1080/2f3640/white?text=FRC+Robotik+Takımı');"></div>
+    <header id="home" class="relative bg-neutral-950 text-white min-h-[60vh] md:min-h-[75vh] flex items-center justify-center p-4 overflow-hidden">
+        <div class="absolute inset-0 bg-cover bg-center opacity-40" style="background-image: url('https://placehold.co/1920x1080/0a0a0a/6366f1?text=FRC+Robotik+Takımı');"></div>
         <div class="relative z-10 text-center animate-fadeIn">
             <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight">Geleceğin Mühendislerini ve Liderlerini Yetiştiriyoruz.</h1>
-            <p class="mt-4 text-lg md:text-2xl text-indigo-300 font-medium">WildHunt FRC Takımı</p>
+            <p class="mt-4 text-lg md:text-2xl text-indigo-400 font-medium">WildHunt FRC Takımı</p>
             <a href="#vision" class="mt-8 inline-block px-8 py-4 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold rounded-full shadow-lg transform hover:scale-105 transition-transform duration-300">
                 Hakkımızda Daha Fazla Bilgi Edinin
             </a>
@@ -103,60 +104,60 @@
         <section id="vision" class="py-12 md:py-16">
             <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Vizyonumuz & Misyonumuz</h2>
             <div class="grid md:grid-cols-2 gap-8 lg:gap-12">
-                <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg border border-gray-100">
-                    <h3 class="text-2xl font-bold text-indigo-600 mb-4">Vizyonumuz</h3>
-                    <p class="text-gray-600 leading-relaxed mb-4">
+                <div class="bg-gray-900 p-6 md:p-8 rounded-xl shadow-lg border border-gray-800">
+                    <h3 class="text-2xl font-bold text-indigo-400 mb-4">Vizyonumuz</h3>
+                    <p class="text-gray-300 leading-relaxed mb-4">
                         Bir yıl içinde yerel STEM ekosisteminde örnek gösterilen, yenilikçi problem çözme ve güçlü iletişim yetkinlikleriyle öne çıkan bir takım olmayı hedefliyoruz. Beş yıl içinde ise, ulusal ve uluslararası arenada Türkiye'yi temsil eden, sürdürülebilir bir lider organizasyon olmayı vizyonluyoruz.
                     </p>
-                    <ul class="list-disc list-inside space-y-2 text-sm text-gray-500 mt-4">
+                    <ul class="list-disc list-inside space-y-2 text-sm text-gray-400 mt-4">
                         <li>**1. Yıl:** "Rookie All-Star" veya benzeri bir ödül kazanmak.</li>
                         <li>**3. Yıl:** En az 3 farklı liseden öğrenci ve 200'den fazla öğrenciye robotik atölyesi.</li>
                         <li>**5. Yıl:** En az 2 yeni FRC takımına mentorluk yapmak ve uluslararası turnuvaya katılmak.</li>
                     </ul>
                 </div>
-                <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg border border-gray-100">
-                    <h3 class="text-2xl font-bold text-indigo-600 mb-4">Misyonumuz</h3>
-                    <p class="text-gray-600 leading-relaxed">
+                <div class="bg-gray-900 p-6 md:p-8 rounded-xl shadow-lg border border-gray-800">
+                    <h3 class="text-2xl font-bold text-indigo-400 mb-4">Misyonumuz</h3>
+                    <p class="text-gray-300 leading-relaxed">
                         Lise öğrencilerini FRC platformu aracılığıyla, STEM alanında yaratıcı ve etik liderlere dönüştürmektir. Bu platformu kullanarak onlara sadece teknik beceriler değil, aynı zamanda eleştirel düşünme, takım çalışması ve toplumsal sorumluluk aşılamayı amaçlıyoruz.
                     </p>
-                    <div class="mt-6 p-4 bg-gray-50 rounded-lg border border-gray-200">
-                        <p class="font-medium text-gray-700">Günlük Kararlarda Etki:</p>
-                        <p class="text-sm text-gray-600 mt-2">En kolay yolu seçmek yerine, öğrencilerin en fazla şeyi öğreneceği daha karmaşık ve pedagojik olarak zengin bir yaklaşımı tercih ediyoruz. Örneğin, bir parçayı satın almak yerine, öğrencilerin kendi tasarımlarıyla üretmelerini teşvik ettik.</p>
+                    <div class="mt-6 p-4 bg-gray-800 rounded-lg border border-gray-700">
+                        <p class="font-medium text-gray-200">Günlük Kararlarda Etki:</p>
+                        <p class="text-sm text-gray-400 mt-2">En kolay yolu seçmek yerine, öğrencilerin en fazla şeyi öğreneceği daha karmaşık ve pedagojik olarak zengin bir yaklaşımı tercih ediyoruz. Örneğin, bir parçayı satın almak yerine, öğrencilerin kendi tasarımlarıyla üretmelerini teşvik ettik.</p>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- About Us Section -->
-        <section id="about" class="py-12 md:py-16 bg-gray-100 rounded-xl px-6 md:px-12">
+        <section id="about" class="py-12 md:py-16 bg-gray-900 rounded-xl px-6 md:px-12">
             <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Hakkımızda</h2>
             
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Pedagogical Approach Card -->
-                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-200">
-                    <h3 class="text-xl font-bold text-gray-800 mb-2">Pedagojik Yaklaşımımız</h3>
-                    <p class="text-gray-600 text-sm">Proje tabanlı öğrenme ve mentorluk yaklaşımlarını bir arada kullanıyoruz. Öğrencilerimiz mentorlarımızın rehberliğinde gerçek dünya problemlerini çözerek öğreniyor.</p>
-                    <ul class="list-disc list-inside text-gray-500 text-xs mt-3 space-y-1">
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-700">
+                    <h3 class="text-xl font-bold text-gray-200 mb-2">Pedagojik Yaklaşımımız</h3>
+                    <p class="text-gray-300 text-sm">Proje tabanlı öğrenme ve mentorluk yaklaşımlarını bir arada kullanıyoruz. Öğrencilerimiz mentorlarımızın rehberliğinde gerçek dünya problemlerini çözerek öğreniyor.</p>
+                    <ul class="list-disc list-inside text-gray-400 text-xs mt-3 space-y-1">
                         <li>**Teknik Beceriler:** CAD, Yazılım (Java/Python), Elektronik.</li>
                         <li>**21. Yüzyıl Becerileri:** Takım Çalışması, İletişim, Liderlik.</li>
                     </ul>
                 </div>
 
                 <!-- Differentiation Card -->
-                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-200">
-                    <h3 class="text-xl font-bold text-gray-800 mb-2">Kanıtlanmış Farklarımız</h3>
-                    <p class="text-gray-600 text-sm">Bizi diğer takımlardan ayıran en önemli özelliklerimiz, veri odaklı mühendislik ve kapsamlı toplumsal programlarımızdır.</p>
-                    <ul class="list-disc list-inside text-gray-500 text-xs mt-3 space-y-1">
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-700">
+                    <h3 class="text-xl font-bold text-gray-200 mb-2">Kanıtlanmış Farklarımız</h3>
+                    <p class="text-gray-300 text-sm">Bizi diğer takımlardan ayıran en önemli özelliklerimiz, veri odaklı mühendislik ve kapsamlı toplumsal programlarımızdır.</p>
+                    <ul class="list-disc list-inside text-gray-400 text-xs mt-3 space-y-1">
                         <li>**Veri Odaklı Mühendislik:** Teknik kararlarımızı sezgisel değil, test verilerine ve mühendislik analizlerine dayandırıyoruz.</li>
                         <li>**Toplumsal Program:** Dezavantajlı gruplara yönelik ücretsiz robotik atölyeleri düzenliyoruz.</li>
                     </ul>
                 </div>
 
                 <!-- Community Impact Card -->
-                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-200">
-                    <h3 class="text-xl font-bold text-gray-800 mb-2">Toplumsal Katkımız</h3>
-                    <p class="text-gray-600 text-sm">Toplumsal katkı bizim için büyük önem taşıyor. Programlarımızla daha geniş kitlelere ulaşıyoruz.</p>
-                    <ul class="list-disc list-inside text-gray-500 text-xs mt-3 space-y-1">
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-700">
+                    <h3 class="text-xl font-bold text-gray-200 mb-2">Toplumsal Katkımız</h3>
+                    <p class="text-gray-300 text-sm">Toplumsal katkı bizim için büyük önem taşıyor. Programlarımızla daha geniş kitlelere ulaşıyoruz.</p>
+                    <ul class="list-disc list-inside text-gray-400 text-xs mt-3 space-y-1">
                         <li>**Atölyeler:** Yerel topluluk merkezlerinde ücretsiz robotik ve kodlama atölyeleri.</li>
                         <li>**Mentorluk:** Yeni kurulan FRC takımlarına bilgi ve deneyimlerimizi aktarıyoruz.</li>
                         <li>**DEI:** Takımdaki kız öğrenci oranını artırmak için özel çaba gösteriyoruz.</li>
@@ -168,24 +169,24 @@
         <!-- Team & Leadership Section -->
         <section id="team" class="py-12 md:py-16">
             <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Takımımız & Liderlik</h2>
-            <div class="bg-white p-6 md:p-10 rounded-xl shadow-lg border border-gray-100 grid md:grid-cols-2 gap-8">
+            <div class="bg-gray-900 p-6 md:p-10 rounded-xl shadow-lg border border-gray-800 grid md:grid-cols-2 gap-8">
                 <div>
-                    <h3 class="text-2xl font-bold text-indigo-600 mb-4">Organizasyon Şeması</h3>
-                    <p class="text-gray-600 leading-relaxed">
+                    <h3 class="text-2xl font-bold text-indigo-400 mb-4">Organizasyon Şeması</h3>
+                    <p class="text-gray-300 leading-relaxed">
                         Organizasyon şemamız ve görev tanımlarımız günceldir. Her birim liderinin (mekanik, yazılım, PR vb.) yetki ve sorumlulukları net bir şekilde belirlenmiştir. Bu, sorumluluk-yetki çakışmalarını en aza indirir.
                     </p>
-                    <img src="https://placehold.co/600x400/f3f4f6/374151?text=Organizasyon+Şeması" alt="Organizasyon Şeması" class="mt-4 rounded-lg shadow-md">
+                    <img src="https://placehold.co/600x400/1e293b/94a3b8?text=Organizasyon+Şeması" alt="Organizasyon Şeması" class="mt-4 rounded-lg shadow-md">
                 </div>
                 <div>
-                    <h3 class="text-2xl font-bold text-indigo-600 mb-4">Liderlik Sürekliliği</h3>
-                    <p class="text-gray-600 leading-relaxed">
+                    <h3 class="text-2xl font-bold text-indigo-400 mb-4">Liderlik Sürekliliği</h3>
+                    <p class="text-gray-300 leading-relaxed">
                         Liderlik sürekliliği planımız, mevcut liderlerin bir sonraki nesil liderleri yetiştirmesine dayanır. Her lider, kendi alanında en az bir potansiyel lider adayı belirler ve onlara düzenli olarak sorumluluklar verir.
                     </p>
-                    <h3 class="text-2xl font-bold text-indigo-600 mt-6 mb-4">Bilgi Kaybının Önlenmesi</h3>
-                    <p class="text-gray-600 leading-relaxed">
+                    <h3 class="text-2xl font-bold text-indigo-400 mt-6 mb-4">Bilgi Kaybının Önlenmesi</h3>
+                    <p class="text-gray-300 leading-relaxed">
                         Gönüllü ve öğrenci deviniminde bilgi kaybını önlemek için iki katmanlı bir dokümantasyon stratejisi izliyoruz:
                     </p>
-                    <ul class="list-disc list-inside space-y-2 text-sm text-gray-500 mt-4">
+                    <ul class="list-disc list-inside space-y-2 text-sm text-gray-400 mt-4">
                         <li>**Teknik Günlükler:** Her alt takım, çalışmalarını, karşılaşılan sorunları ve çözümleri detaylı olarak kaydeder.</li>
                         <li>**Onboarding Kılavuzları:** Her rol için yeni gelenlere yol gösterecek detaylı kılavuzlar ve eğitim materyalleri hazırlıyoruz.</li>
                     </ul>
@@ -194,29 +195,29 @@
         </section>
 
         <!-- Projects Section -->
-        <section id="projects" class="py-12 md:py-16 bg-gray-100 rounded-xl px-6 md:px-12">
+        <section id="projects" class="py-12 md:py-16 bg-gray-900 rounded-xl px-6 md:px-12">
             <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Teknik Süreçlerimiz</h2>
-            <div class="bg-white p-6 md:p-10 rounded-xl shadow-lg border border-gray-200">
-                <p class="text-gray-600 leading-relaxed mb-6">
+            <div class="bg-gray-800 p-6 md:p-10 rounded-xl shadow-lg border border-gray-700">
+                <p class="text-gray-300 leading-relaxed mb-6">
                     Robotumuzun tasarımından üretimine kadar olan süreçlerimizde **"Basitleştir-Standardize Et-Modülerleştir"** prensiplerini uyguluyoruz. Bu yaklaşım, robotun hem verimli hem de kolayca bakımı yapılabilir olmasını sağlıyor.
                 </p>
                 <div class="grid md:grid-cols-3 gap-6 text-center">
-                    <div class="p-6 bg-gray-50 rounded-xl border border-gray-200">
-                        <h4 class="text-xl font-semibold text-gray-800">Basitleştirme</h4>
-                        <p class="text-sm text-gray-600 mt-2">En basit ve en az parçayla en yüksek verimi almayı hedefleriz.</p>
+                    <div class="p-6 bg-gray-900 rounded-xl border border-gray-700">
+                        <h4 class="text-xl font-semibold text-gray-200">Basitleştirme</h4>
+                        <p class="text-sm text-gray-400 mt-2">En basit ve en az parçayla en yüksek verimi almayı hedefleriz.</p>
                     </div>
-                    <div class="p-6 bg-gray-50 rounded-xl border border-gray-200">
-                        <h4 class="text-xl font-semibold text-gray-800">Standardizasyon</h4>
-                        <p class="text-sm text-gray-600 mt-2">Cıvata boyutlarından, yazılım kütüphanelerine kadar ortak standartlar kullanırız.</p>
+                    <div class="p-6 bg-gray-900 rounded-xl border border-gray-700">
+                        <h4 class="text-xl font-semibold text-gray-200">Standardizasyon</h4>
+                        <p class="text-sm text-gray-400 mt-2">Cıvata boyutlarından, yazılım kütüphanelerine kadar ortak standartlar kullanırız.</p>
                     </div>
-                    <div class="p-6 bg-gray-50 rounded-xl border border-gray-200">
-                        <h4 class="text-xl font-semibold text-gray-800">Modülerleştirme</h4>
-                        <p class="text-sm text-gray-600 mt-2">Robotu, bağımsız olarak test edilip onarılabilecek modüllerden oluşacak şekilde tasarlarız.</p>
+                    <div class="p-6 bg-gray-900 rounded-xl border border-gray-700">
+                        <h4 class="text-xl font-semibold text-gray-200">Modülerleştirme</h4>
+                        <p class="text-sm text-gray-400 mt-2">Robotu, bağımsız olarak test edilip onarılabilecek modüllerden oluşacak şekilde tasarlarız.</p>
                     </div>
                 </div>
                 <div class="mt-8 text-center">
-                    <h4 class="text-2xl font-bold text-gray-800 mb-2">Veri Odaklı Kararlar</h4>
-                    <p class="text-gray-600 leading-relaxed">
+                    <h4 class="text-2xl font-bold text-gray-200 mb-2">Veri Odaklı Kararlar</h4>
+                    <p class="text-gray-300 leading-relaxed">
                         Robotun hareket hızı ve atış doğruluğu gibi metrikleri düzenli olarak test ederek, tüm teknik kararlarımızı somut verilere dayandırıyoruz.
                     </p>
                 </div>
@@ -227,27 +228,56 @@
         <section id="sponsors" class="py-12 md:py-16">
             <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">İş Birlikleri & Sponsorlarımız</h2>
             <div class="text-center mb-8">
-                <p class="text-lg text-gray-600">
+                <p class="text-lg text-gray-300">
                     Takımımıza destek olan değerli üniversite ve sanayi ortaklarımıza teşekkür ederiz.
                 </p>
             </div>
-            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16 bg-white p-8 rounded-xl shadow-lg border border-gray-100">
+            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16 bg-gray-900 p-8 rounded-xl shadow-lg border border-gray-800">
                 <!-- Sponsor Logos - Placeholder images -->
-                <img src="https://placehold.co/150x80/e5e7eb/4b5563?text=Sponsor+1" alt="Sponsor 1" class="h-16 md:h-20 w-auto">
-                <img src="https://placehold.co/150x80/e5e7eb/4b5563?text=Sponsor+2" alt="Sponsor 2" class="h-16 md:h-20 w-auto">
-                <img src="https://placehold.co/150x80/e5e7eb/4b5563?text=Sponsor+3" alt="Sponsor 3" class="h-16 md:h-20 w-auto">
-                <img src="https://placehold.co/150x80/e5e7eb/4b5563?text=Sponsor+4" alt="Sponsor 4" class="h-16 md:h-20 w-auto">
+                <img src="https://placehold.co/150x80/292524/a3a3a3?text=Sponsor+1" alt="Sponsor 1" class="h-16 md:h-20 w-auto">
+                <img src="https://placehold.co/150x80/292524/a3a3a3?text=Sponsor+2" alt="Sponsor 2" class="h-16 md:h-20 w-auto">
+                <img src="https://placehold.co/150x80/292524/a3a3a3?text=Sponsor+3" alt="Sponsor 3" class="h-16 md:h-20 w-auto">
+                <img src="https://placehold.co/150x80/292524/a3a3a3?text=Sponsor+4" alt="Sponsor 4" class="h-16 md:h-20 w-auto">
             </div>
         </section>
 
         <!-- Contact Section -->
-        <section id="contact" class="py-12 md:py-16 bg-gray-900 text-white rounded-xl px-6 md:px-12">
+        <section id="contact" class="py-12 md:py-16 bg-gray-950 text-white rounded-xl px-6 md:px-12">
             <div class="text-center mb-12">
                 <h2 class="text-3xl md:text-4xl font-bold mb-4">Bize Ulaşın</h2>
-                <p class="text-lg text-gray-300">İş birliği ve sponsorluk fırsatları için bize yazın.</p>
+                <p class="text-lg text-gray-400">İş birliği ve sponsorluk fırsatları için bize yazın.</p>
             </div>
+
+            <!-- Yeni eklenen iletişim bilgileri -->
+            <div class="max-w-xl mx-auto mb-10 text-center space-y-6">
+                <!-- E-posta -->
+                <div class="p-4 bg-gray-900 rounded-lg shadow-inner">
+                    <h3 class="text-xl font-semibold mb-2 text-indigo-400">E-posta</h3>
+                    <a href="mailto:wildhuntrobotics@gmail.com" class="text-lg text-gray-300 hover:underline">wildhuntrobotics@gmail.com</a>
+                </div>
+                <!-- Telefon -->
+                <div class="p-4 bg-gray-900 rounded-lg shadow-inner">
+                    <h3 class="text-xl font-semibold mb-2 text-indigo-400">Telefon</h3>
+                    <a href="tel:+905451776075" class="text-lg text-gray-300 hover:underline">+90 545 177 6075</a>
+                </div>
+                <!-- Adres -->
+                <div class="p-4 bg-gray-900 rounded-lg shadow-inner">
+                    <h3 class="text-xl font-semibold mb-2 text-indigo-400">Adres</h3>
+                    <p class="text-lg text-gray-300">50. Yıl Mahallesi 2038sk. No1/a Sultangazi İstanbul</p>
+                </div>
+                <!-- Instagram -->
+                <div class="p-4 bg-gray-900 rounded-lg shadow-inner">
+                    <h3 class="text-xl font-semibold mb-2 text-indigo-400">Instagram</h3>
+                    <a href="https://www.instagram.com/wildhuntrobotics?igsh=dms4ZHY5MTdocnIx" target="_blank" class="text-lg text-gray-300 hover:underline">@wildhuntrobotics</a>
+                </div>
+            </div>
+
             <div class="max-w-xl mx-auto">
-                <form class="space-y-6">
+                <!-- Netlify Forms için form -->
+                <form name="contact" method="POST" data-netlify="true" class="space-y-6">
+                    <!-- Netlify'ın bot koruması için gerekli gizli alan -->
+                    <input type="hidden" name="form-name" value="contact">
+
                     <div>
                         <label for="name" class="block text-sm font-medium text-gray-300">Adınız Soyadınız</label>
                         <input type="text" id="name" name="name" class="mt-1 block w-full rounded-md bg-gray-800 border-gray-700 text-white shadow-sm focus:border-indigo-500 focus:ring-indigo-500">
@@ -271,7 +301,7 @@
     </main>
 
     <!-- Footer -->
-    <footer class="bg-gray-800 text-gray-400 py-6">
+    <footer class="bg-gray-900 text-gray-500 py-6">
         <div class="container mx-auto px-4 text-center">
             <p>&copy; 2024 WildHunt FRC Takımı. Tüm hakları saklıdır.</p>
         </div>
@@ -315,8 +345,8 @@
         // Intersection Observer to highlight active navigation link
         const sections = document.querySelectorAll('section, header');
         const options = {
-            rootMargin: '0px',
-            threshold: 0.5 // Adjust this value to change when the link becomes active
+            rootMargin: '-50% 0% -50% 0%',
+            threshold: 0 // Adjust this value to change when the link becomes active
         };
 
         const observer = new IntersectionObserver((entries, observer) => {
